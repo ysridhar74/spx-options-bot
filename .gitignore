@@ -1,0 +1,40 @@
+# ── Credentials — NEVER commit these ──
+.env
+*.env
+.env.*
+
+# ── Trade data — local only ──
+trade_log.json
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+env/
+.venv/
+pip-wheel-metadata/
+
+# ── OS ──
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──
+*.log
+logs/
